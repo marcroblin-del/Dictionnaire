@@ -217,13 +217,17 @@
         <option value="en|fr">EN → FR</option>
         <option value="fr|en">FR → EN</option>
       </select>
-      <button class="quiz" onclick="chercher()">Chercher</button>
+            <div style="display:flex;gap:8px">
+        <button class="quiz" onclick="chercher()">Chercher</button>
+        <button style="background:#95a5a6" onclick="effacerCherche()">✕ Effacer</button>
+      </div>
     </div>
     <div id="resultats"></div>
   </div>
 
-  <div class="search">
-    <input type="text" id="recherche" placeholder="🔎 Rechercher un mot..." oninput="afficher()">
+    <div class="search" style="display:flex;gap:8px">
+    <input type="text" id="recherche" placeholder="🔎 Rechercher un mot..." oninput="afficher()" style="flex:1;min-width:0">
+    <button style="background:#95a5a6" onclick="effacerRecherche()">✕</button>
   </div>
 
   <div class="count" id="count"></div>
