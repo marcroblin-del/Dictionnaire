@@ -565,13 +565,16 @@ function garder(fr, en) {
   sauver();
   afficher();
  // ---------- Boutons « Effacer » ----------
+  sauver();
+  afficher();
+ // ---------- Boutons « Effacer » ----------
 function effacerRecherche() {
   const r = document.getElementById("recherche");
   r.value = "";
   afficher();
   r.focus();
 }
- 
+
 function effacerCherche() {
   const c = document.getElementById("cherche");
   c.value = "";
@@ -580,6 +583,7 @@ function effacerCherche() {
 }
   toast("Gardé ✓");
 }
+
 
 // ---------- Dictionnaire hors-ligne (utilisé si internet ne marche pas) ----------
 // Format : anglais=français/autre sens   (une ligne par mot, tu peux en ajouter)
