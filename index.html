@@ -564,6 +564,20 @@ function garder(fr, en) {
   mots.push({ fr, en, fav: false });
   sauver();
   afficher();
+ // ---------- Boutons « Effacer » ----------
+function effacerRecherche() {
+  const r = document.getElementById("recherche");
+  r.value = "";
+  afficher();
+  r.focus();
+}
+ 
+function effacerCherche() {
+  const c = document.getElementById("cherche");
+  c.value = "";
+  document.getElementById("resultats").innerHTML = "";
+  c.focus();
+}
   toast("Gardé ✓");
 }
 
